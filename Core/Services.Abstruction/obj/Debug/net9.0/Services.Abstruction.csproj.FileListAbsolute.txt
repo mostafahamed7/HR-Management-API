@@ -1,0 +1,17 @@
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Services.Abstruction.deps.json
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Services.Abstruction.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Services.Abstruction.pdb
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Shared.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Shared.pdb
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.csproj.AssemblyReference.cache
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.AssemblyInfoInputs.cache
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.AssemblyInfo.cs
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.csproj.CoreCompileInputs.cache
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.D4FAF98A.Up2Date
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\refint\Services.Abstruction.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\Services.Abstruction.pdb
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\obj\Debug\net9.0\ref\Services.Abstruction.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Domain.dll
+C:\Me\.NET_Projects\HR Management System_Solution\Core\Services.Abstruction\bin\Debug\net9.0\Domain.pdb
